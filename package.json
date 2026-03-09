@@ -1,0 +1,27 @@
+{
+  "name": "labsoft2026",
+  "version": "1.0.0",
+  "description": "Proyecto desarrollado para la asignatura **Laboratorio de Ingeniería del Software (UPCT)** para la gestión del mantenimiento en redes OT de la Mancomunidad de Los Canales del Taibilla.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jose-vazquez/labsoft2026.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jose-vazquez/labsoft2026/issues"
+  },
+  "homepage": "https://github.com/jose-vazquez/labsoft2026#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
